@@ -2,9 +2,9 @@
 
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjR6cjVnam55NmZkZGNpam1pbml1NW1zMGk4emRucDZ4MWI0Ymo0aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1C8bHHJturSx2/giphy.gif" width="220" alt="coding gif" />
 
-# 👋 Hi, I'm Abdallah Ayman Mohamed
+# Hi, I'm Abdallah Ayman Mohamed
 
-### 🎓 Data Scientist Intern @ DEPI · IT Student @ NCTU · Cairo, Egypt 🇪🇬
+### Data Scientist Intern @ DEPI · IT Student @ NCTU · Cairo, Egypt 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=640&lines=Machine+Learning+%26+NLP;Turning+data+into+decisions;Measuring+models+honestly)](https://git.io/typing-svg)
 
@@ -16,17 +16,17 @@
 
 ---
 
-## 🧠 About Me
+## About Me
 
 I build machine learning systems and measure them honestly: what the model actually scores, where it fails, and whose work each number is.
 
-- 🔬 Currently: LLM authorship attribution and ICU deterioration early warning
-- 🏆 2nd place, Voltra × Beyond Solution AI Healthcare Hackathon
-- 🌱 Interests: machine learning, NLP, data engineering
+- Currently: LLM authorship attribution and ICU deterioration early warning
+- 2nd place, Voltra × Beyond Solution AI Healthcare Hackathon
+- Interests: machine learning, NLP, data engineering
 
 ---
 
-## 🚀 Featured Work
+## Featured Work
 
 | Project | What it is | Result |
 |---|---|---|
@@ -34,11 +34,11 @@ I build machine learning systems and measure them honestly: what the model actua
 | **ICU Guard** | ICU deterioration early warning on eICU v2.0.1 | Mortality AUROC 0.833 · deterioration AUROC 0.751 · 238 tests |
 | **[Codveda Internship](https://github.com/Bodaxxt/Codveda_Internship)** | Cleaning & EDA → ML modeling → time series & neural networks | 3 progressive levels |
 | **[Customer Churn](https://github.com/Bodaxxt/DEPI-Graduation-Project)** | Churn prediction + Streamlit dashboard | [Live dashboard](https://churnscope.streamlit.app/) |
-| **[Smart Glasses](https://github.com/Bodaxxt/Graduation-Project-smart)** | Python graduation project | ⭐ 4 |
+| **[Smart Glasses](https://github.com/Bodaxxt/Graduation-Project-smart)** | Python graduation project | 4 |
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 <div align="center">
 
@@ -57,7 +57,7 @@ I build machine learning systems and measure them honestly: what the model actua
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -72,10 +72,10 @@ I build machine learning systems and measure them honestly: what the model actua
 
 <div align="center">
 
-### 💬 Let's connect
+### Let's connect
 
 [LinkedIn](https://www.linkedin.com/in/abdallaha/) · [Kaggle](https://www.kaggle.com/abdallahayman22)
 
-🌱 #datascience #machinelearning #nlp #python
+ #datascience #machinelearning #nlp #python
 
 </div>
